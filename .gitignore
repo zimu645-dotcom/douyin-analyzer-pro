@@ -1,0 +1,24 @@
+# 运行时数据（含 API Key、登录态、报告，不提交）
+data/
+accounts/
+
+# 采集产出（含用户昵称/uid 等个人信息）
+out/
+
+# 第三方源码与凭证（websign_env.json 含 ECDSA 私钥 + cookie）
+vendor/
+
+# Python
+__pycache__/
+*.pyc
+
+# 打包产物
+build/
+dist/
+*.exe
+
+# 浏览器内核
+browsers/
+
+# 浏览器 profile（登录态）
+browser/
